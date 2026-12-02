@@ -1,0 +1,13 @@
+{
+  "name": "clinic-ai-assistant",
+  "version": "0.1.0",
+  "description": "Multi-tenant AI front-desk assistant for dental and medical clinics (starter)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "eval": "node eval/run.js",
+    "chat": "node src/chat.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}

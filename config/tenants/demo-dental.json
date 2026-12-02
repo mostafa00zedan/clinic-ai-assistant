@@ -1,0 +1,153 @@
+{
+  "id": "demo-dental",
+  "name": "Bright Smile Dental (demo)",
+  "tone": "warm, polite, concise",
+  "slotMinutes": 30,
+  "workingHours": {
+    "mon": [
+      "09:00",
+      "17:00"
+    ],
+    "tue": [
+      "09:00",
+      "17:00"
+    ],
+    "wed": [
+      "09:00",
+      "17:00"
+    ],
+    "thu": [
+      "09:00",
+      "17:00"
+    ],
+    "fri": [
+      "09:00",
+      "17:00"
+    ],
+    "sat": [
+      "09:00",
+      "13:00"
+    ]
+  },
+  "emergencyLine": "the clinic's urgent line or your local emergency number",
+  "extraEmergencyPatterns": [],
+  "messages": {
+    "emergency": "This sounds urgent. Please call your local emergency number or the clinic's urgent line right now. I'm alerting our team too.",
+    "clinical": "I can't give medical advice, but I'll pass your question to our team and they will get back to you shortly.",
+    "fallback": "Thanks for your message. I'll pass this to our team and they will reply as soon as possible.",
+    "bookingOffer": "I can help you book. These times are available:",
+    "noSlots": "I couldn't find an open time right now. I'll ask our team to contact you.",
+    "disclosure": "Hi! I'm the automated assistant of Bright Smile Dental. I can answer questions and book appointments, and our team steps in when needed.",
+    "bookingHowTo": "Reply with the number you prefer, or say \"later\" for other times.",
+    "askName": "Great choice. What's your full name for the booking?",
+    "bookingConfirmed": "You're booked for",
+    "bookingFooter": "Reply \"cancel\" or \"reschedule\" if your plans change. We'll send you a reminder.",
+    "bookingAbandoned": "No problem, I haven't booked anything. Message me any time.",
+    "slotTaken": "Sorry, that time was just taken. Here are the next available times:",
+    "rescheduleOffer": "Sure, here are times for your new appointment:",
+    "cancelled": "Your appointment is cancelled. Message me whenever you'd like to rebook.",
+    "unsupported": "I can only read text messages. I've passed this to our team and they will reply soon."
+  },
+  "faq": [
+    {
+      "id": "hours",
+      "question": "What are your opening hours?",
+      "keywords": [
+        "hours",
+        "open",
+        "opening",
+        "close",
+        "closing",
+        "time"
+      ],
+      "answer": "We're open Monday to Friday 9:00-17:00 and Saturday 9:00-13:00."
+    },
+    {
+      "id": "services",
+      "question": "What services do you offer?",
+      "keywords": [
+        "services",
+        "treatment",
+        "cleaning",
+        "filling",
+        "braces",
+        "whitening",
+        "implant"
+      ],
+      "answer": "We offer check-ups, cleaning, fillings, whitening, braces, and implants."
+    },
+    {
+      "id": "whitening-price",
+      "question": "How much does whitening cost?",
+      "keywords": [
+        "price",
+        "cost",
+        "whitening",
+        "much"
+      ],
+      "answer": "Whitening typically starts from [PRICE]. The exact price depends on the treatment, and our team will confirm it when you book."
+    },
+    {
+      "id": "insurance",
+      "question": "Do you accept insurance?",
+      "keywords": [
+        "insurance",
+        "coverage",
+        "covered"
+      ],
+      "answer": "We work with [LIST OF INSURERS]. Please send your insurance name and our team will confirm coverage."
+    },
+    {
+      "id": "first-visit",
+      "question": "What should I bring to my first visit?",
+      "keywords": [
+        "first",
+        "visit",
+        "bring",
+        "prepare",
+        "new patient"
+      ],
+      "answer": "Please bring a photo ID, your insurance card if you have one, and arrive 10 minutes early to fill in a short form."
+    },
+    {
+      "id": "cancellation",
+      "question": "What is your cancellation policy?",
+      "keywords": [
+        "cancel",
+        "cancellation",
+        "reschedule",
+        "late",
+        "fee"
+      ],
+      "answer": "Please let us know at least 24 hours before your appointment so we can offer the time to another patient."
+    },
+    {
+      "id": "location",
+      "question": "Where are you located?",
+      "keywords": [
+        "where",
+        "location",
+        "address",
+        "directions",
+        "parking"
+      ],
+      "answer": "We're at [ADDRESS]. Parking is [PARKING INFO]."
+    }
+  ],
+  "live": false,
+  "timezone": "UTC",
+  "minNoticeMinutes": 120,
+  "minutesPerHandledMessage": 2,
+  "closedDates": [],
+  "webKeyEnv": "WEB_KEY_DEMO_DENTAL",
+  "icsKey": "change-me-long-random-string",
+  "staff": {
+    "webhookUrl": ""
+  },
+  "whatsapp": {
+    "phoneNumberId": "",
+    "tokenEnv": "WHATSAPP_TOKEN",
+    "reminderTemplate": "appointment_reminder",
+    "language": "en"
+  }
+}
